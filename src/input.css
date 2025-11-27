@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@theme{
+  /*buat warna primary, secondary, dark */
+  --color-primary: oklch(29.3% 0.066 243.157);
+  --color-secondary: oklch(71.2% 0.194 13.428);
+  --color-dark: oklch(13% 0.028 261.692);
+}
+@layer utilities{
+   /*ubah font */
+   body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* style tombol hamburger */
+  .hamburger-line {
+    @apply w-[30px] h-[2px] my-2 block ;
+  }
+
+  /* efek hamburger-active ketika tombol di klik */
+  .hamburger-active > span:nth-child(1) {
+    @apply rotate-45;
+  }
+
+  .hamburger-active > span:nth-child(2) {
+    @apply scale-0;
+  }
+
+  .hamburger-active > span:nth-child(3) {
+    @apply -rotate-45;
+  }
+}
